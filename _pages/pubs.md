@@ -27,7 +27,9 @@ permalink: /pubs/
 
 <!-- ### Preprint -->
 
+### 2027
 
+- [**AAAI**] Jianan Ma, et. al. , **Jingyi Wang**. *Learning When to Intervene: Trajectory-Aligned Training for Multi-Interface Agent Guardrails.* The 41st AAAI Conference on Artificial Intelligence, Montréal, Canada, Feb 2027. (5545/42024, acceptance rate: 13.2%)
 
 ### 2026
 
